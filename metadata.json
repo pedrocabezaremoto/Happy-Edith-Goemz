@@ -1,0 +1,7 @@
+{
+  "name": "63 Aniversario - Pedro Manuel",
+  "description": "Una landing page conmemorativa y elegante para celebrar el 63º cumpleaños de Pedro Manuel, con galería interactiva y música ambiental.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
